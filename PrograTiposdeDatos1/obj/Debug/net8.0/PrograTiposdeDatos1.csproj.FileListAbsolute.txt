@@ -1,0 +1,14 @@
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\bin\Debug\net8.0\PrograTiposdeDatos1.exe
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\bin\Debug\net8.0\PrograTiposdeDatos1.deps.json
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\bin\Debug\net8.0\PrograTiposdeDatos1.runtimeconfig.json
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\bin\Debug\net8.0\PrograTiposdeDatos1.dll
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\bin\Debug\net8.0\PrograTiposdeDatos1.pdb
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\PrograTiposdeDatos1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\PrograTiposdeDatos1.AssemblyInfoInputs.cache
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\PrograTiposdeDatos1.AssemblyInfo.cs
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\PrograTiposdeDatos1.csproj.CoreCompileInputs.cache
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\PrograTiposdeDatos1.dll
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\refint\PrograTiposdeDatos1.dll
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\PrograTiposdeDatos1.pdb
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\PrograTiposdeDatos1.genruntimeconfig.cache
+C:\Users\monge\source\repos\PrograTiposdeDatos1\PrograTiposdeDatos1\obj\Debug\net8.0\ref\PrograTiposdeDatos1.dll
